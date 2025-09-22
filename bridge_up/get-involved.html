@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get Involved – Bridge Up</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <style>
+    body {
+      background: linear-gradient(180deg,#071126 0%, #041124 100%);
+      color: #e6eef8;
+      margin: 0;
+      min-height: 100vh;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 12px;
+    }
+    header.top {
+      background: linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius: 18px;
+      padding: 18px;
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 18px;
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(255,255,255,0.03);
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+    .logo {
+      width: 56px !important;
+      height: 56px !important;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+    .brand h1 {
+      font-size: 18px;
+      margin: 0;
+      letter-spacing: -0.2px;
+    }
+    .brand p {
+      margin: 0;
+      font-size: 12px;
+      color: #94a3b8;
+    }
+    .hero-cta {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    nav.hero-cta a,
+    nav.hero-cta .btn-primary {
+      text-align: center;
+      min-width: 100px;
+      padding: 8px 14px;
+      margin: 2px 0;
+    }
+    main.container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+    section {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+    }
+    .panel {
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      padding: 2em;
+      border-radius: 24px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      max-width: 700px;
+      width: 100%;
+      margin: 2em 0;
+      text-align: left;
+    }
+    .panel .title {
+      font-size: 2em;
+      color: #ff4b4b;
+      margin-bottom: 0.5em;
+      text-align: center;
+    }
+    .panel .subtitle {
+      font-size: 1.1em;
+      line-height: 1.7;
+      color: #e6eef8;
+      text-align: left;
+    }
+    .feature {
+      margin-bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      width: 100%;
+    }
+    .feature label {
+      font-weight: 600;
+      margin-bottom: 4px;
+      display: block;
+      color: #ff4b4b;
+    }
+    .feature input[type="text"],
+    .feature input[type="email"],
+    .feature select {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #222;
+      margin-bottom: 10px;
+      font-size: 1em;
+      box-sizing: border-box;
+      background: #0f1724;
+      color: #e6eef8;
+    }
+    .feature .phone-row {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .btn-primary {
+      background: linear-gradient(90deg,#ff4b4b,#ff8f4b);
+      color: #fff;
+      font-weight: bold;
+      border: none;
+      border-radius: 10px;
+      padding: 0.8em 1.5em;
+      cursor: pointer;
+      transition: background 0.2s;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 8px;
+      text-align: center;
+    }
+    .btn-primary:hover {
+      background: linear-gradient(90deg,#ff8f4b,#ff4b4b);
+      color: #fff;
+    }
+    .features {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 18px;
+      align-items: stretch;
+    }
+    .btn-ghost {
+      background: transparent;
+      color: #94a3b8;
+      border: 1px solid rgba(255,255,255,0.03);
+      padding: 8px 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.2s, border-color 0.2s;
+      text-align: center;
+    }
+    .btn-ghost.active,
+    .btn-ghost:hover {
+      color: #ff4b4b;
+      border-color: #ff4b4b;
+    }
+    footer {
+      margin-top: 24px;
+      color: #94a3b8;
+      font-size: 13px;
+      text-align: center;
+      width: 100%;
+    }
+    @media (max-width: 900px) {
+      .panel {
+        padding: 1em;
+        border-radius: 0;
+        box-shadow: none;
+        margin: 12px 0;
+        max-width: 100%;
+      }
+      header.top {
+        flex-direction: column;
+        gap: 8px;
+        align-items: flex-start;
+      }
+      .logo {
+        width: 44px !important;
+        height: 44px !important;
+      }
+      .panel .title {
+        font-size: 1.3em;
+      }
+      .panel .subtitle {
+        font-size: 1em;
+      }
+      main.container {
+        padding: 0;
+      }
+      section {
+        margin: 0;
+        padding: 0;
+      }
+      .features {
+        gap: 6px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <div class="brand">
+        <img src="images/logo.jpg" alt="Bridge Up Logo" class="logo">
+        <div>
+          <h1>Bridge Up</h1>
+          <p>Connect. Serve. Grow.</p>
+        </div>
+      </div>
+      <nav class="hero-cta">
+        <a href="index.html" class="btn-ghost">Home</a>
+        <a href="about.html" class="btn-ghost">About</a>
+        <a href="programs.html" class="btn-ghost">Programs</a>
+        <a href="gallery.html" class="btn-ghost">Gallery</a>
+        <a href="get-involved.html" class="btn-primary active">Get Involved</a>
+        <a href="contact.html" class="btn-ghost">Contact</a>
+      </nav>
+    </header>
+    <main class="container">
+      <section>
+        <div class="panel">
+          <h2 class="title">Get Involved</h2>
+          <p class="subtitle">
+            Join Bridge Up and help us make a difference! Whether you want to volunteer, become a member, or support us with a donation, your involvement matters.<br><br>
+            <strong>Volunteer:</strong> Sign up for upcoming events and projects.<br>
+            <strong>Membership:</strong> Join as a free member and receive updates, or stay tuned for premium options.<br>
+            <strong>Donate:</strong> Support our work via PayPal, Stripe, or M-Pesa.<br>
+            <strong>Merch Store:</strong> Coming soon!
+          </p>
+          <form id="volunteer-form" class="feature">
+            <label for="name">Name:</label>
+            <input type="text" name="name" id="name" required>
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" required>
+            <label for="country-search">Search Country:</label>
+            <input type="text" id="country-search" placeholder="Type to search..." style="margin-bottom:10px;">
+            <label for="phone">Phone Number:</label>
+            <div class="phone-row">
+              <select id="country-code" name="country-code" style="max-width:180px;">
+                <option value="+1" data-country="United States">+1 (United States)</option>
+                <option value="+44" data-country="United Kingdom">+44 (United Kingdom)</option>
+                <option value="+254" data-country="Kenya">+254 (Kenya)</option>
+                <option value="+91" data-country="India">+91 (India)</option>
+                <option value="+81" data-country="Japan">+81 (Japan)</option>
+                <option value="+49" data-country="Germany">+49 (Germany)</option>
+                <option value="+86" data-country="China">+86 (China)</option>
+                <option value="+61" data-country="Australia">+61 (Australia)</option>
+                <option value="+33" data-country="France">+33 (France)</option>
+                <option value="+234" data-country="Nigeria">+234 (Nigeria)</option>
+                <!-- Add all other countries here -->
+              </select>
+              <input type="text" name="phone" id="phone" placeholder="712345678" required style="flex:1;">
+            </div>
+            <label for="interest">Area of Interest:</label>
+            <input type="text" name="interest" id="interest">
+            <button type="submit" class="btn-primary">Sign Up</button>
+          </form>
+          <div class="features">
+            <a href="paypal.php" class="btn-primary">Donate with PayPal</a>
+            <a href="mpesa.php" class="btn-primary">Donate with M-Pesa</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div style="width:100%;text-align:center;color:#94a3b8;font-size:13px;">
+        &copy; <?= date('Y') ?> Bridge Up. All rights reserved.
+      </div>
+    </footer>
+    <script>
+      document.getElementById('country-search').addEventListener('input', function() {
+        var search = this.value.toLowerCase();
+        var select = document.getElementById('country-code');
+        for (var i = 0; i < select.options.length; i++) {
+          var country = select.options[i].getAttribute('data-country') || '';
+          var code = select.options[i].value;
+          select.options[i].style.display =
+            country.toLowerCase().includes(search) || code.includes(search) ? '' : 'none';
+        }
+      });
+
+      document.getElementById('volunteer-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        var name = document.getElementById('name').value.trim();
+        var email = document.getElementById('email').value.trim();
+        var countryCode = document.getElementById('country-code').value;
+        var phone = document.getElementById('phone').value.trim();
+        var interest = document.getElementById('interest').value.trim();
+        var text = encodeURIComponent(
+          "Bridge Up Volunteer Registration\nName: " + name +
+          "\nEmail: " + email +
+          "\nPhone: " + countryCode + " " + phone +
+          "\nArea of Interest: " + interest
+        );
+        var wa_url = "https://wa.me/254102727696?text=" + text;
+        window.open(wa_url, "_blank");
+      });
+    </script>
+  </div>
+</body>
+</html>
+</html>
